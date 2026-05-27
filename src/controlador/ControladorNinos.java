@@ -73,4 +73,20 @@ public ListaEspera registrarEnListaEspera(int id, Nino nino, Sucursal sucursal) 
         }
     }
 }
+
+    public int getTotalNinos() {
+        return listaNinos.size();
+    }
+
+    public int getTotalPadres() {
+        return listaPadres.size();
+    }
+
+    public int getTotalFamilias() {
+        return listaFamilias.size();
+    }
+
+    public int getTotalListaEspera() {
+        return listaEspera.size();
+    }
 }

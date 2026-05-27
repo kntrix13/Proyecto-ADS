@@ -70,4 +70,20 @@ public class ControladorActividades implements IGestionActividades {
         System.out.println("Descuento: " + actividad.getDescuento());
         System.out.println("Costo final: " + actividad.calcularCostoFinal());
     }
+
+    public int getTotalActividades() {
+        return listaActividades.size();
+    }
+
+    public int getTotalRecursos() {
+        return listaRecursos.size();
+    }
+
+    public int getTotalParticipaciones() {
+        return listaParticipaciones.size();
+    }
+
+    public int getTotalAutorizaciones() {
+        return listaAutorizaciones.size();
+    }
 }

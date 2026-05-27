@@ -1,8 +1,9 @@
 package persistencia;
 
-import java.io.BufferedReader;
-import java.io.FileReader;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
 public class Deserializador {
 
@@ -10,14 +11,7 @@ public class Deserializador {
         String contenido = "";
 
         try {
-            BufferedReader lector = new BufferedReader(new FileReader(nombreArchivo));
-            String linea;
-
-            while ((linea = lector.readLine()) != null) {
-                contenido = contenido + linea + "\n";
-            }
-
-            lector.close();
+            contenido = Files.readString(Path.of(nombreArchivo), StandardCharsets.UTF_8);
 
             System.out.println("Información leída correctamente desde el archivo: " + nombreArchivo);
 

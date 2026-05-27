@@ -38,4 +38,8 @@ public class ControladorPagos implements IGestionPagos {
             }
         }
     }
+
+    public int getTotalPagos() {
+        return listaPagos.size();
+    }
 }

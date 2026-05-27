@@ -1,15 +1,15 @@
 package persistencia;
 
-import java.io.FileWriter;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
 public class Serializador {
 
     public void guardarTexto(String nombreArchivo, String contenido) {
         try {
-            FileWriter escritor = new FileWriter(nombreArchivo);
-            escritor.write(contenido);
-            escritor.close();
+            Files.writeString(Path.of(nombreArchivo), contenido, StandardCharsets.UTF_8);
 
             System.out.println("Información guardada correctamente en el archivo: " + nombreArchivo);
 

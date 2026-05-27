@@ -51,4 +51,12 @@ public class ControladorEmpleados implements IGestionEmpleados {
             }
         }
     }
+
+    public int getTotalEmpleados() {
+        return listaEmpleados.size();
+    }
+
+    public int getTotalCargos() {
+        return listaCargos.size();
+    }
 }

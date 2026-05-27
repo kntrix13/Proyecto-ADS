@@ -50,4 +50,16 @@ public class ControladorVacunacion implements IGestionVacunacion {
     public void mostrarVacunasCarnet(CarnetVacunas carnet) {
         carnet.mostrarVacunaciones();
     }
+
+    public int getTotalVacunas() {
+        return listaVacunas.size();
+    }
+
+    public int getTotalVacunaciones() {
+        return listaVacunaciones.size();
+    }
+
+    public int getTotalCarnets() {
+        return listaCarnets.size();
+    }
 }
